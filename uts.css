@@ -1,0 +1,475 @@
+/* HOME */
+/* Foto header jambore */
+header {
+    background-color: rgb(237, 236, 236);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    position: fixed;
+    display: flex;
+    gap: 900px;
+}
+.header {
+    width: 15%;
+    position: fixed sticky;
+    background-position: left;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    justify-content: center;
+    text-align: center;
+    margin-left: 15px;
+}
+
+.isi-body-home {
+    margin-top: 100px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.deskripsi-almuk {
+    text-align: center;
+    font-size: 15px;
+    word-spacing: 1px;
+    line-height: 30px;
+}
+.reveal-logo {
+    background: #ddd;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.proudly-sangker {
+    text-align: center;
+    margin-bottom: 0;
+    word-spacing: 2px;
+}
+.proudly-caption {
+    text-align: center;
+    margin-top: 5px;
+    word-spacing: 2px;
+}
+.deskripsi-jambore {
+    text-align: center;
+    font-size: 15px;
+    word-spacing: 1px;
+    line-height: 30px;
+}
+
+/* Navigasi bar menu */
+/* BARU - Navbar dropdown */
+/* navbar utama */
+.navbar-dropdown {
+    display: flex;
+}
+.navbar-dropdown ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.navbar-dropdown li {
+    position: relative;
+}
+.navbar-dropdown a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+.navbar a:hover {
+    background-color: rgb(213, 36, 36);
+}
+/* dropdown */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: rgb(189, 16, 16);
+  min-width: 140px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+}
+.dropdown-menu li a {
+  color: yellow;
+  padding: 12px 15px;
+  display: block;
+  white-space: normal;
+}
+.dropdown-menu li a:hover {
+  background-color: rgb(213, 36, 36);
+}
+/* saat hover dropdown muncul */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+/* hover efek untuk dropdown induk */
+.dropdown > a {
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.dropdown:hover > a {
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 200px;
+    position: fixed;
+    min-height: 100vh;
+    background: #8f0707;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+.realtime {
+    background: #c0c0c0;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.video-teaser {
+    position: relative;
+    padding-bottom: 177.77%;
+    height: 0;
+    overflow: hidden;
+    max-width: 100%;
+    border-radius: 8px; 
+}
+.video-teaser iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.after-movie {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.after-movie iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.konten-utama-home {
+    margin-left: 220px;
+}
+
+/* Reveal logo dan tanggal */
+.announce {
+    margin: 30px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.foto-pendamping {
+    width: 200px;
+    height: 220px;
+    justify-content: center;
+    padding-top: 40px;
+}
+.foto-utama {
+    width: 280px;
+    height: 300px;
+}
+.deskripsi-jambore {
+    padding: 5px;
+}
+
+/* Content home (body) */
+.content-home {
+    margin: 30px;
+    position: relative;
+    padding: 20px;
+}
+.detail-home {
+    display: flex;
+    gap: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    background: #fff;
+    background-color: rgb(255, 200, 127);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.foto-home {
+    width: 200px;
+    border-radius: 10px;
+}
+.judul-part {
+    letter-spacing: 1px;
+}
+.caption-part {
+    font-size: 15px;
+    line-height: 1px;
+    line-height: 25px;
+}
+.judul-postingan {
+    text-align: center;
+}
+.header-berjalan {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    background: rgb(244, 194, 85);
+}
+.header-berjalan h2 {
+    display: inline-block;
+    padding-left: 100%;
+    animation: berjalan 12s linear infinite;
+}
+@keyframes berjalan {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+.postingan-berita img {
+    width: 150px;
+}
+.berita {
+    display: flex;
+    gap: 30px;
+}
+.berita h4 {
+    font-size: 18px;
+}
+.berita p {
+    font-size: 15px;
+}
+.dua-berita {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* ABOUT */
+/* Sangga Kerja */
+.section-sangker {
+    background: #ddd;
+    padding-top: 15px;
+    padding-bottom: 45px;
+}
+.sangga-kerja {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.sangga-kerja h2 {
+    font-size: 20px;
+}
+.nama-saka {
+    margin-top: 0px;
+    margin-bottom: 1px;
+}
+.deskripsi-saka {
+    margin-top: 0px;
+}
+.saka {
+    background-color: white;
+    width: 250px;
+    text-align: center;
+    align-items: end;
+    padding-top: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+}
+.saka2 {
+    background-color: white;
+    width: 250px;
+    text-align: center;
+    align-items: end;
+    justify-content: end;
+    padding-top: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+}
+
+/* Divisi Sangga Kerja */
+.divisi {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.divisi-saka {
+    background-color: white;
+    width: 200px;
+    text-align: left;
+    padding-top: 10px;
+    padding-bottom: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    border-radius: 20px;
+}
+.divisi-saka li {
+    font-size: 15px;
+}
+.logo-support img {
+    width: 70px;
+    margin: 5px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* ACTIVITY */
+/* Rundown kegiatan */
+.judul-rundown {
+    text-align: center;
+    padding-top: 10px;
+    margin-bottom: 0;
+}
+#judul {
+    margin-bottom: 5px;
+}
+#deskripsi-judul {
+    margin-top: 0;
+}
+.bagian-rundown {
+    background-color: #ddd;
+}
+.rundown-kegiatan {
+    background: #ddd;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+    margin-top: 0;
+}
+.waktu-pelaksanaan {
+    background: white;
+    padding: 20px;
+    padding-top: 100px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    width: 250px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.jadwal-kegiatan {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.jadwal-hari {
+    display: flex;
+    background: white;
+    border-radius: 15px;
+    /* overflow: hidden; */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.tanggal {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+}
+.aktivitas {
+    padding: 15px 20px;
+}
+
+/* Pemateri */
+.judul-pemateri {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.subjudul-pemateri {
+    text-align: center;
+    margin-top: 0;
+}
+.all-pemateri {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.pemateri {
+    background-color: rgb(244, 194, 85);
+    border-radius: 50px 50px 0 0;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    transition: 0.3s;
+    width: 280px;
+    text-align: center;
+}
+.foto-pemateri {
+    width: 250px;
+}
+.nama-pemateri {
+    margin-top: 0px;
+    margin-bottom: 1px;
+}
+.deskripsi-pemateri {
+    margin-top: 0px;
+}
+
+/* GALLERY */
+.cover-galeri {
+    text-align: center;
+}
+.galeri {
+    background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(uts-image/apiunggun.jpg);
+    background-size: 100% 100%;
+    padding-top: 140px;
+    padding-bottom: 140px;
+    color: white;
+}
+.isi-galeri img {
+    width: 300px;
+    padding: 5px;
+}
+
+/* REGISTRATION */
+.formulir {
+    text-align: center;
+    background: #ddd;
+    width: 750px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTACT */
+.section-contact {
+    display: flex;
+    justify-content: center;
+}
+.detail-contact {
+    display: flex;
+    flex-direction: column;
+}
+
+/* FOOTER */
+.footer-home {
+    text-align: center;
+    background-color: maroon;
+    color: white;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-size: smaller;
+    margin-left: 220px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+footer {
+    text-align: center;
+    background-color: maroon;
+    color: white;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    font-size: smaller;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
